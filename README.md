@@ -6,7 +6,7 @@
 
 <a href="https://localhostshinn.xyz"><img alt="Portfolio: localhostshinn.xyz" src="https://img.shields.io/badge/Portfolio-localhostshinn.xyz-5C5C5C?style=flat-square&labelColor=111111"></a>
 <a href="https://www.linkedin.com/in/naing-shin-thant-zaw/"><img alt="LinkedIn: naing-shin-thant-zaw" src="https://img.shields.io/badge/LinkedIn-naing--shin--thant--zaw-5C5C5C?style=flat-square&labelColor=111111"></a>
-<a href="mailto:naingshinthantzaw04@gmail.com"><img alt="Email: naingshinthantzaw04@gmail.com" src="https://img.shields.io/badge/Email-naingshinthantzaw04%40gmail.com-5C5C5C?style=flat-square&labelColor=111111"></a>
+<a href="mailto:naingshinthantzaw04@gmail.com"><img alt="Email: naingshinthantzaw31@gmail.com" src="https://img.shields.io/badge/Email-naingshinthantzaw04%40gmail.com-5C5C5C?style=flat-square&labelColor=111111"></a>
 <img alt="Open to junior Cloud and DevOps roles" src="https://img.shields.io/badge/Status-open_to_work-F26A1B?style=flat-square&labelColor=111111">
 
 ```text
