@@ -6,7 +6,7 @@
 
 <a href="https://localhostshinn.xyz"><img alt="Portfolio: localhostshinn.xyz" src="https://img.shields.io/badge/Portfolio-localhostshinn.xyz-57534e?style=flat-square&labelColor=1a1a1a"></a>
 <a href="https://www.linkedin.com/in/naing-shin-thant-zaw/"><img alt="LinkedIn: naing-shin-thant-zaw" src="https://img.shields.io/badge/LinkedIn-naing--shin--thant--zaw-57534e?style=flat-square&labelColor=1a1a1a"></a>
-<a href="mailto:naingshinthantzaw04@gmail.com"><img alt="Email: naingshinthantzaw31@gmail.com" src="https://img.shields.io/badge/Email-naingshinthantzaw04%40gmail.com-57534e?style=flat-square&labelColor=1a1a1a"></a>
+<a href="mailto:naingshinthantzaw31@gmail.com"><img alt="Email: naingshinthantzaw31@gmail.com" src="https://img.shields.io/badge/Email-naingshinthantzaw31%40gmail.com-57534e?style=flat-square&labelColor=1a1a1a"></a>
 <a href="https://www.credly.com/badges/6e871609-0c99-4973-b61a-cd750183e8a6"><img alt="AWS Certified Solutions Architect – Associate, verify on Credly" src="https://img.shields.io/badge/AWS_Certified-Solutions_Architect_%E2%80%93_Associate-57534e?style=flat-square&labelColor=1a1a1a"></a>
 <img alt="Open to junior Cloud and DevOps roles" src="https://img.shields.io/badge/Status-open_to_work-ff5f1f?style=flat-square&labelColor=1a1a1a">
 
