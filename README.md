@@ -119,15 +119,7 @@ Delivered three internal systems into production, working with finance stakehold
 
 ### <img src="assets/mark.svg" width="10" height="10" alt=""> Stack
 
-<img alt="AWS" src="https://img.shields.io/badge/AWS-F26A1B?style=flat-square">
-<img alt="Terraform" src="https://img.shields.io/badge/Terraform-111111?style=flat-square&logo=terraform&logoColor=white">
-<img alt="Ansible" src="https://img.shields.io/badge/Ansible-111111?style=flat-square&logo=ansible&logoColor=white">
-<img alt="Docker" src="https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=white">
-<img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-111111?style=flat-square&logo=githubactions&logoColor=white">
-<img alt="Linux" src="https://img.shields.io/badge/Linux-111111?style=flat-square&logo=linux&logoColor=white">
-<img alt="Git" src="https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=white">
-<img alt="Python" src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white">
-<img alt="Bash" src="https://img.shields.io/badge/Bash-111111?style=flat-square&logo=gnubash&logoColor=white">
+<p><img alt="AWS" src="https://img.shields.io/badge/AWS-F26A1B?style=flat-square"> <img alt="Terraform" src="https://img.shields.io/badge/Terraform-111111?style=flat-square&logo=terraform&logoColor=white"> <img alt="Ansible" src="https://img.shields.io/badge/Ansible-111111?style=flat-square&logo=ansible&logoColor=white"> <img alt="Docker" src="https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=white"> <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub_Actions-111111?style=flat-square&logo=githubactions&logoColor=white"> <img alt="Linux" src="https://img.shields.io/badge/Linux-111111?style=flat-square&logo=linux&logoColor=white"> <img alt="Git" src="https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=white"> <img alt="Python" src="https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white"> <img alt="Bash" src="https://img.shields.io/badge/Bash-111111?style=flat-square&logo=gnubash&logoColor=white"></p>
 
 <sub><b>Infrastructure</b> &nbsp; EC2 · VPC · ALB · Auto Scaling · ECS Fargate · S3 · CloudFront · Route 53 · ACM · Systems Manager</sub><br>
 <sub><b>Serverless &amp; security</b> &nbsp; Lambda · API Gateway · DynamoDB · Bedrock · IAM · KMS · CloudWatch</sub><br>
