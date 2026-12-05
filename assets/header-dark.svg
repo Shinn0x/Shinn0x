@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="176" viewBox="0 0 880 176" role="img" aria-labelledby="title">
   <title id="title">Naing Shin Thant Zaw. Junior Cloud / DevOps Engineer, AWS Certified, Singapore</title>
   <style>
-    .tag  { font: 600 13px ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; letter-spacing: 2.6px; fill: #F26A1B; }
+    .tag  { font: 600 13px ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; letter-spacing: 2.6px; fill: #ff5f1f; }
     .name { font: 700 46px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; letter-spacing: -1.2px; fill: #FFFFFF; }
-    .role { font: 400 18px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #8E8E8E; }
+    .role { font: 400 18px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #a8a29e; }
   </style>
-  <rect x="0" y="24" width="10" height="10" fill="#F26A1B"/>
+  <rect x="0" y="24" width="10" height="10" fill="#ff5f1f"/>
   <text x="22" y="34" class="tag">AWS  ·  TERRAFORM  ·  ANSIBLE  ·  GITHUB ACTIONS</text>
   <text x="0" y="96" class="name">Naing Shin Thant Zaw</text>
   <text x="0" y="132" class="role">Junior Cloud / DevOps Engineer  ·  AWS Certified  ·  Singapore</text>
-  <rect x="0" y="156" width="64" height="4" fill="#F26A1B"/>
+  <rect x="0" y="156" width="64" height="4" fill="#ff5f1f"/>
 </svg>
